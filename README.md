@@ -47,8 +47,8 @@ METALENSE OPT는 METALENSE 2 를 모니터링하고 관리하는 Windows 기반 
 - 사내 보안 시스템 또는 네트워크 정책(IP 차단 등)에 의해 통신이 제한될 경우 기기와 PC의 연결이 원활하지 않을 수 있습니다.
 
 ## 업데이트 / 릴리즈 노트
-
-### 1.1.0
+<details>
+<summary> v.1.1.0 </summary>
 2026년 8월 28일
 콘텐츠 관리 기능 지원
 - apk 파일 관리
@@ -56,14 +56,16 @@ METALENSE OPT는 METALENSE 2 를 모니터링하고 관리하는 Windows 기반 
 - 기기에 apk 배포/삭제
 - 기기에 콘텐츠(이미지, 동영상, pdf) 배포/삭제 지원
 - 언어 설정 지원 (한국어, English)
+</details>
 
-### 1.0.1
+<details>
+<summary> v.1.0.1 </summary>
 2025년 12월 09일
 첫 공개 버전 배포
 - 기본 기능 구현 완료
 - 설치 프로그램 및 매뉴얼 추가
 - Trial Key 배포
-
+</details>
 
 ## License
 © 2025 P&CSolution. All Rights Reserved.
